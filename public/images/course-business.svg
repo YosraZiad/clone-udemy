@@ -1,0 +1,8 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="200" fill="#6b7280"/>
+  <rect x="80" y="60" width="140" height="80" fill="none" stroke="#ffffff" stroke-width="3" rx="5"/>
+  <rect x="100" y="80" width="100" height="40" fill="#ffffff"/>
+  <circle cx="130" cy="100" r="8" fill="#6b7280"/>
+  <circle cx="170" cy="100" r="8" fill="#6b7280"/>
+  <text x="150" y="170" text-anchor="middle" fill="#ffffff" font-family="Arial" font-size="16" font-weight="bold">Business Course</text>
+</svg>
